@@ -1,3 +1,4 @@
 <resources>
     <dimen name="fab_margin">48dp</dimen>
+    <integer name="picker_grid_span">5</integer>
 </resources>

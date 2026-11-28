@@ -22,4 +22,17 @@
     <string name="no_match_found">No matching image found for timestamp %1$s in selected folder.</string>
     <string name="multiple_matches_title">Select source image (%1$d found)</string>
     <string name="dialog_cancel">Cancel</string>
+
+    <string name="picker_browse_files">Files</string>
+    <string name="picker_all_albums">All images</string>
+    <string name="picker_sort_newest">Newest</string>
+    <string name="picker_sort_oldest">Oldest</string>
+    <string name="picker_sort_name">Name</string>
+    <string name="picker_empty">No images found.</string>
+    <string name="msg_exif_copied">Exif tags were successfully copied.</string>
+    <string name="msg_file_not_selected">Both source and target image should be selected.</string>
+    <string name="msg_read_only_uri">Selected target image URI is read-only and cannot be modified.</string>
+    <string name="msg_write_permission_denied">Write permission was denied for the target image.</string>
+    <string name="msg_copy_failed">Something wrong with CopyExif method. Please check the log messages.</string>
+    <string name="msg_storage_permission_fallback">Storage permission denied. Opening system file picker.</string>
 </resources>
